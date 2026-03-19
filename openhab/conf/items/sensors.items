@@ -1,0 +1,5 @@
+Number Temperature "Temperature [%.1f °C]" <temperature>
+Number Humidity "Humidity [%.0f %%]" <humidity>
+Number LightLevel "Light Level [%d lx]" <light>
+Number EnergyUsage "Energy Usage [%.2f kWh]" <energy>
+Switch MotionDetected "Motion Detected" <motion>

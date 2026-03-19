@@ -1,0 +1,14 @@
+sitemap home label="IoT Dashboard"
+{
+    Frame label="Environment"
+    {
+        Text item=Temperature
+        Text item=Humidity
+        Text item=LightLevel
+        Text item=EnergyUsage
+    }
+    Frame label="Security"
+    {
+        Switch item=MotionDetected
+    }
+}

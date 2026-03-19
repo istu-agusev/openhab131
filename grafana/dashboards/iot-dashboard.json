@@ -1,0 +1,103 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "datasource": "-- Grafana --",
+        "enable": true,
+        "hide": true,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "Annotations & Alerts",
+        "type": "dashboard"
+      }
+    ]
+  },
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Temperature (°C)",
+      "datasource": "InfluxDB",
+      "targets": [
+        {
+          "query": "from(bucket:\"openhab\") |> range(start:-1h) |> filter(fn: (r) => r._measurement == \"Temperature\" and r._field == \"value\")",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "celsius",
+          "color": {"mode":"palette-classic"}
+        }
+      },
+      "gridPos": {"x":0,"y":0,"w":12,"h":8}
+    },
+    {
+      "type": "gauge",
+      "title": "Humidity (%)",
+      "datasource": "InfluxDB",
+      "targets": [
+        {
+          "query": "from(bucket:\"openhab\") |> range(start:-1m) |> filter(fn: (r) => r._measurement == \"Humidity\") |> last()",
+          "refId": "B"
+        }
+      ],
+      "fieldConfig": {"defaults":{"unit":"percent"}},
+      "gridPos":{"x":12,"y":0,"w":6,"h":4}
+    },
+    {
+      "type": "stat",
+      "title": "Light Level (lx)",
+      "datasource": "InfluxDB",
+      "targets":[
+        {
+          "query":"from(bucket:\"openhab\") |> range(start:-1m) |> filter(fn:(r) => r._measurement==\"LightLevel\") |> last()",
+          "refId":"C"
+        }
+      ],
+      "fieldConfig":{"defaults":{"unit":"lux"}},
+      "gridPos":{"x":12,"y":4,"w":6,"h":4}
+    },
+    {
+      "type": "timeseries",
+      "title": "Energy Usage (kWh)",
+      "datasource": "InfluxDB",
+      "targets":[
+        {
+          "query":"from(bucket:\"openhab\") |> range(start:-1h) |> filter(fn:(r) => r._measurement==\"EnergyUsage\")",
+          "refId":"D"
+        }
+      ],
+      "fieldConfig":{"defaults":{"unit":"kWh"}},
+      "gridPos":{"x":0,"y":8,"w":12,"h":8}
+    },
+    {
+      "type": "stat",
+      "title": "Motion Detected",
+      "datasource": "InfluxDB",
+      "targets":[
+        {
+          "query":"from(bucket:\"openhab\") |> range(start:-1m) |> filter(fn:(r)=>r._measurement==\"MotionDetected\") |> last()",
+          "refId":"E"
+        }
+      ],
+      "fieldConfig":{"defaults":{"unit":"short"}},
+      "gridPos":{"x":12,"y":8,"w":6,"h":4}
+    },
+    {
+      "type": "timeseries",
+      "title": "Temperature Anomalies",
+      "datasource": "InfluxDB",
+      "targets":[
+        {
+          "query":"from(bucket:\"openhab\") |> range(start:-1h) |> filter(fn:(r)=>r._measurement==\"Temperature\" and r._value>30)",
+          "refId":"F"
+        }
+      ],
+      "fieldConfig":{"defaults":{"color":{"mode":"thresholds"}}},
+      "gridPos":{"x":0,"y":16,"w":18,"h":8}
+    }
+  ],
+  "schemaVersion": 42,
+  "title": "IoT OpenHAB Dashboard",
+  "uid": "iot_dashboard"
+}

@@ -1,0 +1,49 @@
+
+services:
+
+  openhab:
+    image: openhab/openhab:latest
+    container_name: openhab131
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./openhab/conf:/openhab/conf
+      - ./openhab/userdata:/openhab/userdata
+      - ./openhab/addons:/openhab/addons
+    environment:
+      - USER_ID=1000
+      - GROUP_ID=1000
+    depends_on:
+      - influxdb
+
+  influxdb:
+    image: influxdb:2.7
+    container_name: influxdb
+    ports:
+      - "8086:8086"
+    volumes:
+      - influxdb_data:/var/lib/influxdb2
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: admin
+      DOCKER_INFLUXDB_INIT_PASSWORD: password123
+      DOCKER_INFLUXDB_INIT_ORG: openhab
+      DOCKER_INFLUXDB_INIT_BUCKET: openhab
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: mTxxRZ__sAp3_wX8as8iBCCXDrzYMaz2sY7C0S8_N4IhD5PKX6v5qDBjJRIn7ho8Z2BIupJ8y4pgUFa8WJAWiw==
+
+  grafana:
+    image: grafana/grafana:10.0.0
+    container_name: grafana
+    ports:
+      - "3000:3000"
+
+    volumes:
+      - ./grafana/dashboards:/var/lib/grafana/dashboards
+      - ./grafana/provisioning:/etc/grafana/provisioning
+
+    depends_on:
+      - influxdb
+
+volumes:
+  influxdb_data:
+  grafana_data:

@@ -1,0 +1,8 @@
+rule "Temperature High Alert"
+when
+    Item Temperature changed
+then
+    if (Temperature.state > 30) {
+        logInfo("ALERT", "High temperature detected!")
+    }
+end

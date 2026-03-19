@@ -1,0 +1,36 @@
+{
+  "Andriy": {
+    "class": "org.openhab.core.auth.ManagedUser",
+    "value": {
+      "name": "Andriy",
+      "passwordHash": "PK98rMIpk8bBIghPdFcQLEqTxZA1AEfPu7SchALO5eT3v9PrEEts5pRQ7NlnSu6IixdE4iNMeoXtBmqs6IR3Dw\u003d\u003d",
+      "passwordSalt": "WhDtcXutGMi41EeSEAU19Q2dJIr/EHUrM+xAm7IYPLbyd+K+6U5G1v/rBtQyCgDEkSYWTemDI6na/P4TcMq9mg\u003d\u003d",
+      "roles": [
+        "administrator"
+      ],
+      "sessions": [
+        {
+          "sessionId": "2d650a43-fd41-4511-84ea-367850b13569",
+          "refreshToken": "a47bd2e5bfcf495bb6571120e65cb8a2",
+          "createdTime": "Mar 17, 2026, 7:22:53 AM",
+          "lastRefreshTime": "Mar 17, 2026, 10:04:09 AM",
+          "clientId": "http://localhost:8080",
+          "redirectUri": "http://localhost:8080",
+          "scope": "admin",
+          "sessionCookie": true
+        },
+        {
+          "sessionId": "373316ff-f144-4ba5-bf9a-3c7d30533bf9",
+          "refreshToken": "0fce080ae7e44ecca6fbc8951e9e2f36",
+          "createdTime": "Mar 18, 2026, 3:13:17 PM",
+          "lastRefreshTime": "Mar 18, 2026, 3:13:17 PM",
+          "clientId": "http://localhost:8080",
+          "redirectUri": "http://localhost:8080",
+          "scope": "admin",
+          "sessionCookie": true
+        }
+      ],
+      "apiTokens": []
+    }
+  }
+}

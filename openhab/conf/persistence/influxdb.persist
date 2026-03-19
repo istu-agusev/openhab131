@@ -1,0 +1,16 @@
+Strategies {
+
+    everyMinute : "0 * * * * ?"
+    everyChange : "everyChange"
+
+}
+
+Items {
+
+    Temperature : strategy = everyChange, everyMinute
+    Humidity : strategy = everyChange, everyMinute
+    LightLevel : strategy = everyChange, everyMinute
+    EnergyUsage : strategy = everyChange, everyMinute
+    MotionDetected : strategy = everyChange
+
+}

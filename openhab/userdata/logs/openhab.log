@@ -1,0 +1,155 @@
+2026-03-18 15:08:11.330 [INFO ] [org.openhab.core.Activator          ] - Starting openHAB 5.1.2 (Release Build)
+2026-03-18 15:08:13.461 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/events/states's Observer 
+2026-03-18 15:08:13.471 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/events's Observer 
+2026-03-18 15:08:13.553 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/addons/suggestions's Observer 
+2026-03-18 15:08:13.557 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/services/org.openhab.i18n/config's Observer 
+2026-03-18 15:08:13.565 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/addons/services's Observer 
+2026-03-18 15:08:14.574 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/events/states's Observer 
+2026-03-18 15:08:14.574 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/events's Observer 
+2026-03-18 15:08:14.595 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/services/org.openhab.i18n/config's Observer 
+2026-03-18 15:08:14.604 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/addons/suggestions's Observer 
+2026-03-18 15:08:14.614 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/addons/services's Observer 
+2026-03-18 15:08:17.567 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/events's Observer 
+2026-03-18 15:08:17.569 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/events/states's Observer 
+2026-03-18 15:08:17.609 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/services/org.openhab.i18n/config's Observer 
+2026-03-18 15:08:17.634 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/addons/services's Observer 
+2026-03-18 15:08:17.635 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/addons/suggestions's Observer 
+2026-03-18 15:08:22.572 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/events's Observer 
+2026-03-18 15:08:22.569 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/events/states's Observer 
+2026-03-18 15:08:22.593 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/addons/services's Observer 
+2026-03-18 15:08:22.593 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/addons/suggestions's Observer 
+2026-03-18 15:08:22.596 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/rest/services/org.openhab.i18n/config's Observer 
+2026-03-18 15:08:23.599 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/chart's Observer 
+2026-03-18 15:08:23.605 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/chart's Observer 
+2026-03-18 15:08:32.729 [WARN ] [openhab.core.io.rest.auth.AuthFilter] - Unauthorized API request from 172.19.0.1: Error while processing JWT token
+2026-03-18 15:08:33.516 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'sensors.items'
+2026-03-18 15:08:34.968 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'influxdb.persist'
+2026-03-18 15:08:35.788 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'dashboard.sitemap'
+2026-03-18 15:08:37.451 [WARN ] [ity.CommunityMarketplaceAddonService] - Unable to retrieve marketplace add-ons: java.lang.IllegalStateException: Expected a string but was BEGIN_OBJECT at line 1 column 18821 path $.topic_list.topics[1].tags[0]
+See https://github.com/google/gson/blob/main/Troubleshooting.md#unexpected-json-structure
+2026-03-18 15:08:41.548 [INFO ] [.core.model.lsp.internal.ModelServer] - Started Language Server Protocol (LSP) service on port 5007
+2026-03-18 15:08:42.257 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'TestData.rules'
+2026-03-18 15:08:46.951 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'alerts.rules'
+2026-03-18 15:08:56.902 [INFO ] [.influxdb.InfluxDBPersistenceService] - InfluxDB persistence service started.
+2026-03-18 15:08:56.937 [ERROR] [ence.internal.PersistenceManagerImpl] - bundle org.openhab.core.persistence:5.1.2 (220)[org.openhab.core.persistence.internal.PersistenceManagerImpl(260)] : The addPersistenceService method has thrown an exception
+java.lang.IllegalArgumentException: Invalid cron expression, too little fields. 6 or 7 (with year) expected but was: 'everyChange'
+	at org.openhab.core.scheduler.CronAdjuster.<init>(CronAdjuster.java:96) ~[?:?]
+	at org.openhab.core.internal.scheduler.CronSchedulerImpl.schedule(CronSchedulerImpl.java:67) ~[?:?]
+	at org.openhab.core.internal.scheduler.CronSchedulerImpl.schedule(CronSchedulerImpl.java:61) ~[?:?]
+	at org.openhab.core.persistence.internal.PersistenceManagerImpl$PersistenceServiceContainer.lambda$7(PersistenceManagerImpl.java:535) ~[?:?]
+	at java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) ~[?:?]
+	at java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179) ~[?:?]
+	at java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722) ~[?:?]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[?:?]
+	at java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) ~[?:?]
+	at java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) ~[?:?]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[?:?]
+	at java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[?:?]
+	at org.openhab.core.persistence.internal.PersistenceManagerImpl$PersistenceServiceContainer.schedulePersistJobs(PersistenceManagerImpl.java:531) ~[?:?]
+	at org.openhab.core.persistence.internal.PersistenceManagerImpl.startEventHandling(PersistenceManagerImpl.java:295) ~[?:?]
+	at org.openhab.core.persistence.internal.PersistenceManagerImpl.addPersistenceService(PersistenceManagerImpl.java:166) ~[?:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:245) ~[bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) ~[bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:687) ~[bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:531) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BindMethod.invoke(BindMethod.java:42) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.DependencyManager.doInvokeBindMethod(DependencyManager.java:2086) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.DependencyManager.invokeBindMethod(DependencyManager.java:2061) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.invokeBindMethod(SingleComponentManager.java:443) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.DependencyManager$MultipleDynamicCustomizer.addedService(DependencyManager.java:336) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.DependencyManager$MultipleDynamicCustomizer.addedService(DependencyManager.java:304) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$Tracked.customizerAdded(ServiceTracker.java:1232) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$Tracked.customizerAdded(ServiceTracker.java:1152) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$AbstractTracked.trackAdding(ServiceTracker.java:959) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$AbstractTracked.track(ServiceTracker.java:895) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$Tracked.serviceChanged(ServiceTracker.java:1184) [bundleFile:?]
+	at org.apache.felix.scr.impl.BundleComponentActivator$ListenerInfo.serviceChanged(BundleComponentActivator.java:116) [bundleFile:?]
+	at org.eclipse.osgi.internal.serviceregistry.FilteredServiceListener.serviceChanged(FilteredServiceListener.java:123) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.dispatchEvent(BundleContextImpl.java:961) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:234) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.serviceregistry.ServiceRegistry.publishServiceEventPrivileged(ServiceRegistry.java:937) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.serviceregistry.ServiceRegistry.publishServiceEvent(ServiceRegistry.java:874) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.serviceregistry.ServiceRegistrationImpl.register(ServiceRegistrationImpl.java:141) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.serviceregistry.ServiceRegistry.registerService(ServiceRegistry.java:262) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.registerService(BundleContextImpl.java:500) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$3.register(AbstractComponentManager.java:929) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$3.register(AbstractComponentManager.java:915) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.RegistrationManager.changeRegistration(RegistrationManager.java:133) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.registerService(AbstractComponentManager.java:984) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:752) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.DependencyManager$SingleStaticCustomizer.addedService(DependencyManager.java:1274) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.DependencyManager$SingleStaticCustomizer.addedService(DependencyManager.java:1225) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$Tracked.customizerAdded(ServiceTracker.java:1232) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$Tracked.customizerAdded(ServiceTracker.java:1152) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$AbstractTracked.trackAdding(ServiceTracker.java:959) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$AbstractTracked.track(ServiceTracker.java:895) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ServiceTracker$Tracked.serviceChanged(ServiceTracker.java:1184) [bundleFile:?]
+	at org.apache.felix.scr.impl.BundleComponentActivator$ListenerInfo.serviceChanged(BundleComponentActivator.java:116) [bundleFile:?]
+	at org.eclipse.osgi.internal.serviceregistry.FilteredServiceListener.serviceChanged(FilteredServiceListener.java:123) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.dispatchEvent(BundleContextImpl.java:961) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:234) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.serviceregistry.ServiceRegistry.publishServiceEventPrivileged(ServiceRegistry.java:937) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.serviceregistry.ServiceRegistry.publishServiceEvent(ServiceRegistry.java:874) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.serviceregistry.ServiceRegistrationImpl.register(ServiceRegistrationImpl.java:141) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.serviceregistry.ServiceRegistry.registerService(ServiceRegistry.java:262) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.registerService(BundleContextImpl.java:500) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$3.register(AbstractComponentManager.java:929) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$3.register(AbstractComponentManager.java:915) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.RegistrationManager.changeRegistration(RegistrationManager.java:133) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.registerService(AbstractComponentManager.java:984) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:752) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:674) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enable(AbstractComponentManager.java:437) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.ConfigurableComponentHolder.enableComponents(ConfigurableComponentHolder.java:671) [bundleFile:?]
+	at org.apache.felix.scr.impl.BundleComponentActivator.initialEnable(BundleComponentActivator.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.Activator.loadComponents(Activator.java:593) [bundleFile:?]
+	at org.apache.felix.scr.impl.Activator.access$200(Activator.java:74) [bundleFile:?]
+	at org.apache.felix.scr.impl.Activator$ScrExtension.start(Activator.java:460) [bundleFile:?]
+	at org.apache.felix.scr.impl.AbstractExtender.createExtension(AbstractExtender.java:196) [bundleFile:?]
+	at org.apache.felix.scr.impl.AbstractExtender.modifiedBundle(AbstractExtender.java:169) [bundleFile:?]
+	at org.apache.felix.scr.impl.AbstractExtender.modifiedBundle(AbstractExtender.java:49) [bundleFile:?]
+	at org.osgi.util.tracker.BundleTracker$Tracked.customizerModified(BundleTracker.java:488) [osgi.core-8.0.0.jar:?]
+	at org.osgi.util.tracker.BundleTracker$Tracked.customizerModified(BundleTracker.java:420) [osgi.core-8.0.0.jar:?]
+	at org.osgi.util.tracker.AbstractTracked.track(AbstractTracked.java:232) [osgi.core-8.0.0.jar:?]
+	at org.osgi.util.tracker.BundleTracker$Tracked.bundleChanged(BundleTracker.java:450) [osgi.core-8.0.0.jar:?]
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.dispatchEvent(BundleContextImpl.java:949) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:234) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.EquinoxEventPublisher.publishBundleEventPrivileged(EquinoxEventPublisher.java:229) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.EquinoxEventPublisher.publishBundleEvent(EquinoxEventPublisher.java:138) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.EquinoxEventPublisher.publishBundleEvent(EquinoxEventPublisher.java:130) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor.publishModuleEvent(EquinoxContainerAdaptor.java:217) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.container.Module.publishEvent(Module.java:499) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.container.Module.start(Module.java:486) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:1847) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:136) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:1840) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:1783) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:1745) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1667) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:234) [org.eclipse.osgi-3.18.0.jar:?]
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:345) [org.eclipse.osgi-3.18.0.jar:?]
+2026-03-18 15:09:01.789 [INFO ] [e.automation.internal.RuleEngineImpl] - Rule engine started.
+2026-03-18 15:10:30.873 [INFO ] [g.openhab.core.model.script.TestData] - ANOMALY GENERATED: 43.270794
+2026-03-18 15:10:30.884 [INFO ] [org.openhab.core.model.script.ALERT ] - High temperature detected!
+2026-03-18 15:10:45.857 [INFO ] [g.openhab.core.model.script.TestData] - ANOMALY GENERATED: 42.613335
+2026-03-18 15:10:45.867 [INFO ] [org.openhab.core.model.script.ALERT ] - High temperature detected!
+2026-03-18 15:11:10.849 [INFO ] [g.openhab.core.model.script.TestData] - ANOMALY GENERATED: 37.343533
+2026-03-18 15:11:10.859 [INFO ] [org.openhab.core.model.script.ALERT ] - High temperature detected!
+2026-03-18 15:11:50.863 [INFO ] [g.openhab.core.model.script.TestData] - ANOMALY GENERATED: 40.86881
+2026-03-18 15:11:50.871 [INFO ] [org.openhab.core.model.script.ALERT ] - High temperature detected!
+2026-03-18 15:12:50.860 [INFO ] [g.openhab.core.model.script.TestData] - ANOMALY GENERATED: 42.821766
+2026-03-18 15:12:50.878 [INFO ] [org.openhab.core.model.script.ALERT ] - High temperature detected!
+2026-03-18 15:13:01.638 [WARN ] [.io.rest.auth.internal.TokenResource] - Couldn't find a user with a session matching the provided refresh_token
+2026-03-18 15:13:01.650 [WARN ] [.io.rest.auth.internal.TokenResource] - Token issuing failed: invalid_grant
+2026-03-18 15:13:15.861 [INFO ] [g.openhab.core.model.script.TestData] - ANOMALY GENERATED: 42.44326
+2026-03-18 15:13:15.875 [INFO ] [org.openhab.core.model.script.ALERT ] - High temperature detected!
+2026-03-18 15:13:17.598 [WARN ] [sitemap.internal.SitemapProviderImpl] - Filename `dashboard.sitemap` does not match the name `home` of the sitemap - please fix this as you might see unexpected behavior otherwise.
+2026-03-18 15:13:38.697 [INFO ] [basic.internal.servlet.WebAppServlet] - Stopped Basic UI
+2026-03-18 15:13:38.745 [INFO ] [.influxdb.InfluxDBPersistenceService] - InfluxDB persistence service stopped.
